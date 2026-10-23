@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Select 모델과 섹터를 적용하여 만든 5000+ MMO TCP Fighter 서버입니다.
+  Select 모델과 섹터를 적용하여 만든 10000+ MMO TCP Fighter 서버입니다.
 </p>
 
 ## 시연 영상
