@@ -11,3 +11,8 @@
 ## 시연 영상
 
 https://www.youtube.com/watch?v=oUBKDaZikQQ
+
+## 개발 회고
+
+- [액션 MMO 게임 최적화 회고](https://mekain80.tistory.com/317)
+- [고정 20ms 틱 처리 후속 수정](https://github.com/mekain80/StudyGameServer/commit/1d6034217fa959d05df663c17428a224a25e215b)
